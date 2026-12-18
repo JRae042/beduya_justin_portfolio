@@ -1,6 +1,6 @@
 # Justin Rae S. Beduya — Portfolio
 
-A simple personal portfolio website built with pure PHP 8+, MySQL, HTML, CSS, and a little vanilla JavaScript. No frameworks, no npm, and no Composer.
+A simple personal portfolio website built with pure PHP 8+, MySQL, HTML, CSS, and a little vanilla JavaScript.
 
 **Status:** Complete — foundation, public site, and admin panel are done.
 
